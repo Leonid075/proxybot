@@ -1,0 +1,11 @@
+services:
+  proxybot:
+    build: .
+    restart: always
+    volumes:
+      - dc-data:/data
+    env_file:
+      - .env
+
+volumes:
+  dc-data:
